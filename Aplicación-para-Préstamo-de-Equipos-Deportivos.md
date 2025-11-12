@@ -1,6 +1,7 @@
 Diseño de software de prestamo de equipos deportivos.
 - [[1 Requerimientos]]
 - [[2 Historias de Usuario]]
+- [[2 Escenarios de calidad]]
 - [[3 Mapa de Historias (USM)]]
 - [[4 Vista de contexto]]
 - [[5 Vista funcional]]
