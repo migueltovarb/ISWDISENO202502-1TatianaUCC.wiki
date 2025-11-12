@@ -1,0 +1,12 @@
+
+
+| Tipo de calidad | Escenario | Condición inicial | Evento o acción | Medida de éxito |
+|---|---|---|---|---|
+| Rendimiento (RNF02) | Generación rápida de reportes | El usuario solicita un reporte con rango de fechas amplio (más de 6 meses). | El sistema procesa la consulta. | El tiempo de generación no supera 5 segundos en al menos 9 de cada 10 pruebas. Si alguna supera 5 s, se considera no conforme. |
+| Usabilidad (RNF05) | Interfaz intuitiva de reportes | El usuario accede a la sección “Reportes”. | El sistema muestra filtros de fecha, tipo de registro y botones claros. | Al menos el 90% de los usuarios logra generar un reporte sin ayuda ni guía adicional. |
+| Seguridad (RNF04) | Acceso restringido a reportes | Un usuario sin rol de administrador intenta acceder al módulo. | El sistema verifica permisos. | En todas las pruebas (5/5) el acceso es denegado y se muestra mensaje: “Permiso insuficiente”. Si algún usuario no autorizado accede, no cumple. |
+| Disponibilidad (RNF01) | Generación disponible 24/7 | El sistema se encuentra en horario no laboral. | El usuario solicita generar un reporte. | En 10 intentos aleatorios fuera de horario laboral, el sistema responde correctamente en el 100% de los casos. |
+| Mantenibilidad / Escalabilidad (RNF07) | Incorporación de nuevos tipos de reportes | El desarrollador agrega un nuevo tipo de reporte en la configuración. | Se despliega el sistema con el nuevo tipo agregado. | La adición se realiza sin modificar código base y sin errores en ejecución. Se valida que las funciones previas sigan operando correctamente. |
+| Rendimiento / Escalabilidad (RNF08) | Solicitudes concurrentes de reportes | 50 usuarios generan reportes simultáneamente. | El sistema procesa todas las solicitudes. | En al menos 95% de las pruebas, el tiempo de respuesta se mantiene bajo 5 segundos y sin errores HTTP ni caídas. |
+| Usabilidad / Interacción (RNF06) | Confirmación clara de generación | El usuario finaliza la creación de un reporte. | El sistema genera mensaje de confirmación. | En la mayoría de ejecuciones, el sistema devuelve el mensaje: "Reporte generado exitosamente". Ausencia de mensaje o error implica falla. |
+| Seguridad / Almacenamiento (RNF04) | Exportación segura de datos | El usuario exporta el reporte en PDF o Excel. | El sistema genera el archivo. | En 5 pruebas, 0 archivos contienen datos sensibles (credenciales, contraseñas). Todos los archivos presentan solo la información esperada. Si algún campo sensible aparece, no cumple. |
