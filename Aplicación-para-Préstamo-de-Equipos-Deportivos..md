@@ -8,3 +8,4 @@ Diseño de software de prestamo de equipos deportivos
 - [[7. Vista conceptual]]
 - [[8. Vista de desarrollo]]
 - [[9. Vista de despliegue]]
+- [[10. video explicacion]]
